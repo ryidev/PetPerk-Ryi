@@ -1,5 +1,5 @@
 class SupabaseConfig {
-  static const String supabaseUrl = 'https://chynoxvrhjyszzbzfufj.supabase.co';
+  static const String supabaseUrl = 'https://vhmbkuhdlajlqkmvqbio.supabase.co';
   static const String supabaseAnonKey =
-      'sb_publishable_yH3zFQoH-5LrALoiNmTM2Q_sYAYmORr';
+      'sb_publishable_U0PBNyMyPXxhKFtmNZI1nw_dRYrRxUV';
 }
